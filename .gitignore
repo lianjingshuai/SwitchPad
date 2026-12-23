@@ -1,0 +1,18 @@
+# 构建产物与安装包
+*.apk
+*.exe
+*.zip
+*.class
+*.keystore
+.gradle/
+build/
+bin/
+obj/
+gen/
+classes/
+dex/
+
+# 发布包与其他资料
+最新软件包/
+public_download/
+其他资料/
